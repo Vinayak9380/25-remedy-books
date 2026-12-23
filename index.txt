@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The 25-eBook Prosperity &amp; Protection Bundle | Ancient Vastu, Numerology &amp; Astrology</title>
+  <meta name="description" content="Unlock 25 ancient Vastu, Numerology &amp; Astrology eBooks plus 6 Free Bonuses worth ₹2,500. Remove hidden energy blocks in wealth, career, business, and family peace. Instant PDF download — Today only ₹199." />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="The 25-eBook Prosperity &amp; Protection Bundle — Today Only ₹199" />
+  <meta property="og:description" content="25 Ancient Vastu, Numerology &amp; Astrology secrets + 6 Free Bonuses worth ₹2,500. Instant PDF access in English &amp; Hindi." />
+  <meta property="og:type" content="website" />
+
+  <!-- SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234E1C16'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23F3D27A' stroke-width='2.5'/%3E%3Cpath d='M32 14l5 13 13 5-13 5-5 13-5-13-13-5 13-5z' fill='%23F3D27A'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Cormorant Garamond & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF6EE',
+            ivory: '#F5EFE2',
+            ink: '#2E221D',
+            maroon: '#56211A',
+            'maroon-deep': '#2D0F0B',
+            gold: '#D9B05B',
+            'gold-bright': '#F3D27A',
+            saffron: '#E58A28',
+            'saffron-deep': '#D2601A',
+            muted: '#EDE5D6',
+            'muted-foreground': '#6E5A50',
+            card: '#FFFDF8'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 4px 24px -8px rgba(78, 28, 22, 0.14)',
+            divine: '0 20px 60px -15px rgba(210, 96, 26, 0.35), 0 0 80px rgba(217, 176, 91, 0.22)',
+            glow: '0 0 60px rgba(243, 210, 122, 0.45)',
+            gold: '0 10px 30px -10px rgba(210, 96, 26, 0.42)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --cream: #FAF6EE;
+      --ivory: #F5EFE2;
+      --ink: #2E221D;
+      --maroon: #56211A;
+      --maroon-deep: #2D0F0B;
+      --gold: #D9B05B;
+      --gold-bright: #F3D27A;
+      --saffron: #E58A28;
+      --saffron-deep: #D2601A;
+      --gradient-temple: linear-gradient(180deg, #4E1C16 0%, #2D0F0B 100%);
+      --gradient-cream: radial-gradient(ellipse at top, #FFFDF8 0%, #F5EFE2 100%);
+      --gradient-divine: linear-gradient(135deg, #E58A28 0%, #D2601A 50%, #7C2D12 100%);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      background-color: var(--cream);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: clip;
+    }
+
+    .bg-temple { background: var(--gradient-temple); }
+    .bg-cream-grad { background: var(--gradient-cream); }
+
+    .cta-btn {
+      background: var(--gradient-divine);
+      box-shadow: 0 14px 36px -10px rgba(210, 96, 26, 0.55), 0 0 0 1px rgba(243, 210, 122, 0.35) inset;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 20px 44px -10px rgba(210, 96, 26, 0.65), 0 0 0 1px rgba(243, 210, 122, 0.55) inset;
+    }
+    .cta-btn:active { transform: translateY(0); }
+
+    .gold-rule {
+      height: 2px;
+      width: 72px;
+      background: linear-gradient(90deg, transparent, #D9B05B, #F3D27A, #D9B05B, transparent);
+    }
+
+    /* Subtle Floating Particles */
+    #hero-particles span {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(243, 210, 122, 0.85) 0%, rgba(217, 176, 91, 0) 70%);
+      pointer-events: none;
+      animation: floatUp linear infinite;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(0.8); opacity: 0; }
+      20% { opacity: 0.7; }
+      80% { opacity: 0.5; }
+      100% { transform: translateY(-110px) scale(1.2); opacity: 0; }
+    }
+
+    /* Realistic WhatsApp Wallpaper Pattern */
+    .wa-bg {
+      background-color: #EFEAE2;
+      background-image:
+        radial-gradient(rgba(11, 20, 26, 0.045) 1px, transparent 1px),
+        radial-gradient(rgba(7, 94, 84, 0.04) 1px, transparent 1px);
+      background-size: 20px 20px;
+      background-position: 0 0, 10px 10px;
+    }
+    .wa-phone {
+      box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.14);
+    }
+
+    /* FAQ Accordion */
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.32s ease;
+    }
+    .faq-item[data-open="true"] .faq-content {
+      max-height: 420px;
+    }
+    .faq-item[data-open="true"] .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    /* Toast */
+    .toast-visible {
+      transform: translateY(0) !important;
+      opacity: 1 !important;
+      pointer-events: auto !important;
+    }
+  </style>
+
+  <!-- Optional Meta Pixel Code: Replace YOUR_PIXEL_ID and uncomment when running Meta Ads -->
+  <!--
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  -->
+</head>
+<body class="pb-20 md:pb-24 antialiased">
+  <main class="relative overflow-x-clip">
+
+    <!-- 0. STICKY TOP URGENCY BAR (SINGLE LINE ON ANDROID + LAPTOP) -->
+    <div class="sticky top-0 z-50 bg-maroon-deep text-cream shadow-divine border-b border-gold/30">
+      <div class="mx-auto flex max-w-6xl items-center justify-center gap-3 px-4 py-2.5 text-center leading-none">
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-gold-bright">
+          <svg class="h-4 w-4 shrink-0 text-saffron" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.5 2C11.4 5.2 9.1 7.2 7.5 9.6 6 11.8 5.5 14 6.1 16.4c.7 2.8 3.2 5.1 6.4 5.1 3.7 0 6.5-2.8 6.5-6.6 0-3.1-1.9-5.8-3.8-7.7-.1 1.6-.8 2.9-1.9 3.6.3-3.1-.4-6.2-.8-8.8z"/>
+          </svg>
+          OFFER ENDS IN
+        </span>
+        <div class="inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-bold leading-none tracking-wider text-gold-bright" aria-label="Offer countdown timer">
+          <span class="js-cd-hrs">03</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-min">59</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-sec">55</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative overflow-hidden bg-temple text-cream">
+      <div id="hero-particles" class="absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute inset-0 opacity-20 pointer-events-none" style="background: radial-gradient(circle at 75% 45%, rgba(243,210,122,0.55) 0%, transparent 55%);"></div>
+
+      <div class="relative mx-auto max-w-6xl px-4 pt-5 pb-10 sm:px-6 md:py-20">
+        <div class="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
+
+          <!-- Left Column -->
+          <div class="min-w-0 text-center lg:col-span-6 lg:text-left">
+            <!-- Stacked Pill Badges (Android-first) -->
+            <div class="mb-5 flex flex-col items-center gap-3 lg:items-start">
+              <span class="inline-flex items-center gap-2 rounded-full border border-gold/55 bg-maroon-deep/80 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-bright">
+                <svg class="h-3.5 w-3.5 shrink-0 text-saffron" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.5 2C11.4 5.2 9.1 7.2 7.5 9.6 6 11.8 5.5 14 6.1 16.4c.7 2.8 3.2 5.1 6.4 5.1 3.7 0 6.5-2.8 6.5-6.6 0-3.1-1.9-5.8-3.8-7.7-.1 1.6-.8 2.9-1.9 3.6.3-3.1-.4-6.2-.8-8.8z"/>
+                </svg>
+                LIMITED TIME OFFER
+              </span>
+              <span class="inline-flex items-center gap-2 rounded-full border border-gold/45 bg-saffron/15 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-bright">
+                <svg class="h-3.5 w-3.5 shrink-0 text-gold-bright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                </svg>
+                ENGLISH &amp; HINDI EDITION
+              </span>
+            </div>
+
+            <p class="mb-2.5 text-[11px] sm:text-xs font-medium uppercase tracking-[0.16em] text-gold/90">
+              Your Luck Is Not Bad... Your Energy May Be Blocked!
+            </p>
+
+            <h1 class="font-serif text-[27px] font-bold leading-[1.14] tracking-tight text-cream sm:text-4xl md:text-5xl lg:text-[54px] break-words">
+              You Work Hard Every Day... So Why Does
+              <span class="text-gold-bright italic"> Money Leave Faster </span>
+              Than It Comes In?
+            </h1>
+
+            <p class="mt-4 text-sm leading-relaxed text-cream/85 sm:text-base lg:text-lg max-w-xl mx-auto lg:mx-0">
+              Unlock <span class="font-semibold text-gold-bright">25 Ancient Vastu, Numerology &amp; Astrology Secrets</span> to clear hidden blocks in wealth, career, business, and family peace — plus <span class="font-semibold text-gold-bright">6 Free Bonuses Worth ₹2,500</span>.
+            </p>
+
+            <!-- Mobile Hero Poster (shown above checkmarks on Android/phones) -->
+            <div class="mt-5 mb-2 lg:hidden">
+              <div class="relative mx-auto max-w-sm">
+                <div class="overflow-hidden rounded-2xl border-2 border-gold/55 bg-maroon-deep shadow-divine">
+                  <img src="images/hero-poster.jpg" alt="The 25-eBook Prosperity &amp; Protection Bundle Collection" class="h-auto w-full object-cover" loading="eager" />
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 Solid-Circle Feature Checks -->
+            <ul class="mt-6 grid grid-cols-1 gap-2.5 text-left sm:grid-cols-2 max-w-lg mx-auto lg:mx-0">
+              <li class="flex items-center gap-3 text-sm font-medium text-cream/95">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg>
+                </span>
+                All 25 Prosperity eBooks (PDF)
+              </li>
+              <li class="flex items-center gap-3 text-sm font-medium text-cream/95">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg>
+                </span>
+                6 Free Bonuses Worth ₹2,500
+              </li>
+              <li class="flex items-center gap-3 text-sm font-medium text-cream/95">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg>
+                </span>
+                Simple Home Remedies Only
+              </li>
+              <li class="flex items-center gap-3 text-sm font-medium text-cream/95">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg>
+                </span>
+                English &amp; Hindi Lifetime Access
+              </li>
+            </ul>
+
+            <!-- CTA Button + Price Card -->
+            <div class="mt-7 flex flex-col items-center gap-3.5 sm:flex-row sm:justify-center lg:justify-start">
+              <button type="button" data-open-checkout class="cta-btn w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm sm:text-base font-bold text-cream">
+                Get Instant Access Now
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+
+              <div class="flex items-center gap-3 rounded-2xl border border-gold/40 bg-maroon-deep/70 px-4 py-2 backdrop-blur-sm">
+                <span class="rounded-lg bg-gold-bright px-2 py-1 text-[11px] font-bold uppercase tracking-wider text-maroon-deep">
+                  95% OFF
+                </span>
+                <div class="text-left leading-tight">
+                  <div class="flex items-baseline gap-2">
+                    <span class="font-serif text-3xl font-bold leading-none text-gold-bright">₹199</span>
+                    <span class="text-sm text-cream/60 line-through">₹3,999</span>
+                  </div>
+                  <p class="mt-0.5 text-[11px] text-cream/75">One-time · Lifetime</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Trust Stats Strip -->
+            <div class="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-cream/80 lg:justify-start">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-4 w-4 text-gold-bright" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                9.4/10 Rating
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-4 w-4 text-gold-bright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                16,400+ Downloads
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-4 w-4 text-gold-bright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                100% Secure Payment
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Column: Flagship Hero Poster (Desktop/Laptop) -->
+          <div class="hidden min-w-0 lg:block lg:col-span-6">
+            <div class="relative mx-auto max-w-xl">
+              <div class="absolute -inset-3 rounded-3xl bg-gold/20 blur-2xl pointer-events-none" aria-hidden="true"></div>
+              <div class="relative overflow-hidden rounded-2xl border-2 border-gold/55 bg-maroon-deep shadow-divine">
+                <img src="images/hero-poster.jpg" alt="The 25-eBook Prosperity &amp; Protection Bundle Collection" class="h-auto w-full object-cover" loading="eager" />
+              </div>
+              <p class="mt-3 text-center text-[11px] tracking-wider text-gold/85 uppercase">
+                The Complete 25-Volume Digital Bundle Collection
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. "DOES THIS FEEL FAMILIAR?" 3x3 STRUGGLE GRID -->
+    <section class="bg-cream-grad py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-saffron-deep">Does This Feel Familiar?</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-maroon sm:text-4xl md:text-5xl">
+            This Bundle Is Made For You If...
+          </h2>
+          <div class="gold-rule mx-auto mt-4"></div>
+          <p class="mt-3 text-sm sm:text-base text-muted-foreground">
+            Even sincere hard work can feel stuck when hidden energy and directional imbalances hold you back.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="flex flex-col items-center rounded-2xl border border-gold/30 bg-card p-5 text-center shadow-card transition hover:-translate-y-1">
+            <img src="images/stk-effort.jpg" alt="Endless Effort, Zero Growth" class="h-24 w-24 sm:h-28 sm:w-28 object-contain" loading="lazy" />
+            <h3 class="mt-3 font-serif text-xl font-bold text-maroon leading-tight">Endless Effort, Zero Growth</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Working double hours without seeing proportional income or recognition.</p>
+          </div>
+          <div class="flex flex-col items-center rounded-2xl border border-gold/30 bg-card p-5 text-center shadow-card transition hover:-translate-y-1">
+            <img src="images/stk-promotion.jpg" alt="Promotions Get Delayed" class="h-24 w-24 sm:h-28 sm:w-28 object-contain" loading="lazy" />
+            <h3 class="mt-3 font-serif text-xl font-bold text-maroon leading-tight">Promotions Get Delayed</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Opportunities come close and suddenly get postponed at the last moment.</p>
+          </div>
+          <div class="flex flex-col items-center rounded-2xl border border-gold/30 bg-card p-5 text-center shadow-card transition hover:-translate-y-1">
+            <img src="images/stk-relationship.jpg" alt="Relationship Challenges" class="h-24 w-24 sm:h-28 sm:w-28 object-contain" loading="lazy" />
+            <h3 class="mt-3 font-serif text-xl font-bold text-maroon leading-tight">Relationship Challenges</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Frequent misunderstandings or distance draining peace from your personal life.</p>
+          </div>
+          <div class="flex flex-col items-center rounded-2xl border border-gold/30 bg-card p-5 text-center shadow-card transition hover:-translate-y-1">
+            <img src="images/stk-expenses.jpg" alt="Unexpected Expenses" class="h-24 w-24 sm:h-28 sm:w-28 object-contain" loading="lazy" />
+            <h3 class="mt-3 font-serif text-xl font-bold text-maroon leading-tight">Unexpected Expenses</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Every time savings build up, a sudden bill or repair wipes them out.</p>
+          </div>
+          <div class="flex flex-col items-center rounded-2xl border border-gold/30 bg-card p-5 text-center shadow-card transition hover:-translate-y-1">
+            <img src="images/stk-money.jpg" alt="Money Never Stays" class="h-24 w-24 sm:h-28 sm:w-28 object-contain" loading="lazy" />
+            <h3 class="mt-3 font-serif text-xl font-bold text-maroon leading-tight">Money Never Stays</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Income arrives reliably yet slips away faster than you can plan ahead.</p>
+          </div>
+          <div class="flex flex-col items-center rounded-2xl border border-gold/30 bg-card p-5 text-center shadow-card transition hover:-translate-y-1">
+            <img src="images/stk-stress.jpg" alt="Negative Thoughts &amp; Stress" class="h-24 w-24 sm:h-28 sm:w-28 object-contain" loading="lazy" />
+            <h3 class="mt-3 font-serif text-xl font-bold text-maroon leading-tight">Negative Thoughts &amp; Stress</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Overthinking, mental heaviness, and restless sleep that sap daily focus.</p>
+          </div>
+          <div class="flex flex-col items-center rounded-2xl border border-gold/30 bg-card p-5 text-center shadow-card transition hover:-translate-y-1">
+            <img src="images/stk-stuck.jpg" alt="Plans Get Stuck" class="h-24 w-24 sm:h-28 sm:w-28 object-contain" loading="lazy" />
+            <h3 class="mt-3 font-serif text-xl font-bold text-maroon leading-tight">Plans Get Stuck</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Important deals, launches, or family decisions stalling without clear reason.</p>
+          </div>
+          <div class="flex flex-col items-center rounded-2xl border border-gold/30 bg-card p-5 text-center shadow-card transition hover:-translate-y-1">
+            <img src="images/stk-family.jpg" alt="Family Arguments Increase" class="h-24 w-24 sm:h-28 sm:w-28 object-contain" loading="lazy" />
+            <h3 class="mt-3 font-serif text-xl font-bold text-maroon leading-tight">Family Arguments Increase</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Small disagreements turning tense inside a home that should feel peaceful.</p>
+          </div>
+          <div class="flex flex-col items-center rounded-2xl border border-gold/30 bg-card p-5 text-center shadow-card transition hover:-translate-y-1">
+            <img src="images/stk-salary.jpg" alt="Stagnant Salary or Sales" class="h-24 w-24 sm:h-28 sm:w-28 object-contain" loading="lazy" />
+            <h3 class="mt-3 font-serif text-xl font-bold text-maroon leading-tight">Stagnant Salary or Sales</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Feeling capped at the same income bracket month after month.</p>
+          </div>
+        </div>
+
+        <p class="mt-6 text-center text-sm font-medium italic text-maroon">
+          If you've ever felt this way — you are not alone.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. FEATURED 3D EBOOK COVER SHOWCASE (MATCHING COMPETITOR GALLERY) -->
+    <section id="whats-inside" class="border-y border-gold/25 bg-temple py-14 text-cream sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold-bright">Introducing The Complete Library</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-cream sm:text-4xl md:text-5xl">
+            Look Inside The 25-eBook Editions
+          </h2>
+          <div class="gold-rule mx-auto mt-4"></div>
+          <p class="mt-3 text-sm sm:text-base text-cream/80">
+            Crafted as clear, illustrated digital editions covering every area of prosperity, balance, and daily protection.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-maroon-deep/80 shadow-divine transition hover:-translate-y-1">
+            <img src="images/cover-wealth.jpg" alt="Wealth &amp; Prosperity Remedies eBook" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-4 text-center">
+              <h3 class="font-serif text-xl font-bold text-gold-bright">Wealth &amp; Prosperity Remedies</h3>
+              <p class="mt-1 text-xs text-cream/75">Attract steady cash flow &amp; reduce unexplained expenses.</p>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-maroon-deep/80 shadow-divine transition hover:-translate-y-1">
+            <img src="images/cover-vastu.jpg" alt="Vastu Remedies eBook" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-4 text-center">
+              <h3 class="font-serif text-xl font-bold text-gold-bright">Vastu Remedies</h3>
+              <p class="mt-1 text-xs text-cream/75">Simple, non-destructive shifts for your home &amp; entrance.</p>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-maroon-deep/80 shadow-divine transition hover:-translate-y-1">
+            <img src="images/cover-planetary.jpg" alt="Planetary &amp; Rahu-Ketu Remedies eBook" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-4 text-center">
+              <h3 class="font-serif text-xl font-bold text-gold-bright">Planetary &amp; Rahu-Ketu</h3>
+              <p class="mt-1 text-xs text-cream/75">Easy celestial alignment for clarity and smoother timing.</p>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-maroon-deep/80 shadow-divine transition hover:-translate-y-1">
+            <img src="images/cover-relationship.jpg" alt="Love &amp; Relationship Remedies eBook" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-4 text-center">
+              <h3 class="font-serif text-xl font-bold text-gold-bright">Love &amp; Relationship</h3>
+              <p class="mt-1 text-xs text-cream/75">Restore warmth, patience, and harmony at home.</p>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-maroon-deep/80 shadow-divine transition hover:-translate-y-1">
+            <img src="images/cover-business.jpg" alt="Business Success Remedies eBook" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-4 text-center">
+              <h3 class="font-serif text-xl font-bold text-gold-bright">Business Success Remedies</h3>
+              <p class="mt-1 text-xs text-cream/75">Strengthen client flow, career momentum, and growth.</p>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-maroon-deep/80 shadow-divine transition hover:-translate-y-1">
+            <img src="images/cover-manifestation.jpg" alt="Moon Energy &amp; Manifestation eBook" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-4 text-center">
+              <h3 class="font-serif text-xl font-bold text-gold-bright">Moon Energy &amp; Manifestation</h3>
+              <p class="mt-1 text-xs text-cream/75">Calm daily practices for inner peace and focused intent.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMPLETE 25-EBOOK DIRECTORY -->
+    <section class="bg-cream-grad py-14 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="rounded-3xl border border-gold/35 bg-card p-5 shadow-card sm:p-10">
+          <div class="text-center">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-saffron-deep">Complete Digital Library</p>
+            <h2 class="mt-1.5 font-serif text-3xl font-bold text-maroon sm:text-4xl">
+              All 25 Individual eBooks Included Today
+            </h2>
+            <div class="gold-rule mx-auto mt-3"></div>
+          </div>
+
+          <div id="ebooks-grid" class="mt-8 grid grid-cols-1 gap-x-8 border-t border-gold/25 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Populated cleanly via JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SACRED DAILY REMEDY INGREDIENTS & PRACTICES -->
+    <section class="border-y border-gold/25 bg-muted/45 py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-saffron-deep">No Expensive Rituals Needed</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-maroon sm:text-4xl md:text-5xl">
+            Small Daily Remedies, Simple Kitchen Items
+          </h2>
+          <div class="gold-rule mx-auto mt-4"></div>
+          <p class="mt-3 text-sm sm:text-base text-muted-foreground">
+            Practical wisdom rooted in accessible household ingredients and timeless cosmic principles.
+          </p>
+        </div>
+
+        <div class="mt-10 overflow-hidden rounded-3xl border border-gold/40 bg-card shadow-card">
+          <img src="images/remedies-ingredients.jpg" alt="Traditional remedy ingredients: salt, cloves, cinnamon, bay leaves, black sesame seeds, and brass Vastu compass" class="h-auto w-full object-cover" loading="lazy" />
+        </div>
+
+        <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-3 max-w-4xl mx-auto">
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-card shadow-card transition hover:-translate-y-1">
+            <img src="images/ing-salt.jpg" alt="Salt" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-3 sm:p-4 text-center">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon leading-tight">Salt</h3>
+              <p class="mt-1 text-[11px] sm:text-xs text-muted-foreground leading-snug">Cleanses stagnant home & desk energy</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-card shadow-card transition hover:-translate-y-1">
+            <img src="images/ing-cloves.jpg" alt="Cloves" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-3 sm:p-4 text-center">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon leading-tight">Cloves</h3>
+              <p class="mt-1 text-[11px] sm:text-xs text-muted-foreground leading-snug">Traditional remedy for protection & calm</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-card shadow-card transition hover:-translate-y-1">
+            <img src="images/ing-cinnamon.jpg" alt="Cinnamon" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-3 sm:p-4 text-center">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon leading-tight">Cinnamon</h3>
+              <p class="mt-1 text-[11px] sm:text-xs text-muted-foreground leading-snug">Attracting warmth, focus & prosperity</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-card shadow-card transition hover:-translate-y-1">
+            <img src="images/ing-bay-leaves.jpg" alt="Bay Leaves" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-3 sm:p-4 text-center">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon leading-tight">Bay Leaves</h3>
+              <p class="mt-1 text-[11px] sm:text-xs text-muted-foreground leading-snug">Intention setting & manifestation rituals</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-card shadow-card transition hover:-translate-y-1">
+            <img src="images/ing-sesame.jpg" alt="Black Sesame" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-3 sm:p-4 text-center">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon leading-tight">Black Sesame</h3>
+              <p class="mt-1 text-[11px] sm:text-xs text-muted-foreground leading-snug">Balancing heavy planetary influences</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-card shadow-card transition hover:-translate-y-1">
+            <img src="images/ing-planets.jpg" alt="Planetary Practices" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-3 sm:p-4 text-center">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon leading-tight">Planetary Practices</h3>
+              <p class="mt-1 text-[11px] sm:text-xs text-muted-foreground leading-snug">Simple daily alignment with key planets</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-card shadow-card transition hover:-translate-y-1">
+            <img src="images/ing-numerology.jpg" alt="Numerology" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-3 sm:p-4 text-center">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon leading-tight">Numerology</h3>
+              <p class="mt-1 text-[11px] sm:text-xs text-muted-foreground leading-snug">Lo Shu & missing-number remedies</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-card shadow-card transition hover:-translate-y-1">
+            <img src="images/ing-vastu.jpg" alt="Vastu" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-3 sm:p-4 text-center">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon leading-tight">Vastu</h3>
+              <p class="mt-1 text-[11px] sm:text-xs text-muted-foreground leading-snug">Direction & entrance harmony at home</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-gold/35 bg-card shadow-card transition hover:-translate-y-1">
+            <img src="images/ing-astrology.jpg" alt="Astrology" class="aspect-square w-full object-cover" loading="lazy" />
+            <div class="p-3 sm:p-4 text-center">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-maroon leading-tight">Astrology</h3>
+              <p class="mt-1 text-[11px] sm:text-xs text-muted-foreground leading-snug">Lucky days & Moon-phase awareness</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 6 FREE BONUSES SHOWCASE -->
+    <section class="bg-cream-grad py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-saffron-deep">Special Gifts Today</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-maroon sm:text-4xl md:text-5xl">
+            6 Premium Bonuses Worth ₹2,500 — Free
+          </h2>
+          <div class="gold-rule mx-auto mt-4"></div>
+        </div>
+
+        <div class="mt-10 grid items-center gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <div class="overflow-hidden rounded-2xl border border-gold/40 bg-card shadow-card">
+              <img src="images/bonus-books.jpg" alt="6 Free Bonus Handbooks Included" class="h-auto w-full object-cover" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+            <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-maroon px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-gold-bright">Bonus 1</span>
+                <span class="text-xs font-semibold text-saffron-deep"><span class="line-through text-muted-foreground mr-1">₹700</span> FREE</span>
+              </div>
+              <h3 class="mt-2.5 font-serif text-xl font-bold text-maroon">108 Quick Remedies Handbook</h3>
+              <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Fast, practical solutions for common money, home, and stress problems.</p>
+            </div>
+
+            <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-maroon px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-gold-bright">Bonus 2</span>
+                <span class="text-xs font-semibold text-saffron-deep"><span class="line-through text-muted-foreground mr-1">₹500</span> FREE</span>
+              </div>
+              <h3 class="mt-2.5 font-serif text-xl font-bold text-maroon">Lucky Days &amp; Planet Guide</h3>
+              <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Easy reference guide for timing key meetings, deals, and decisions.</p>
+            </div>
+
+            <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-maroon px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-gold-bright">Bonus 3</span>
+                <span class="text-xs font-semibold text-saffron-deep"><span class="line-through text-muted-foreground mr-1">₹400</span> FREE</span>
+              </div>
+              <h3 class="mt-2.5 font-serif text-xl font-bold text-maroon">Daily Prosperity Routine</h3>
+              <p class="mt-1 text-xs leading-relaxed text-muted-foreground">A calm, focused 5-minute routine built for busy work schedules.</p>
+            </div>
+
+            <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-maroon px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-gold-bright">Bonus 4</span>
+                <span class="text-xs font-semibold text-saffron-deep"><span class="line-through text-muted-foreground mr-1">₹400</span> FREE</span>
+              </div>
+              <h3 class="mt-2.5 font-serif text-xl font-bold text-maroon">21-Day Positive Energy Challenge</h3>
+              <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Step-by-step daily actions to clear clutter and shift home energy.</p>
+            </div>
+
+            <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-maroon px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-gold-bright">Bonus 5</span>
+                <span class="text-xs font-semibold text-saffron-deep"><span class="line-through text-muted-foreground mr-1">₹250</span> FREE</span>
+              </div>
+              <h3 class="mt-2.5 font-serif text-xl font-bold text-maroon">Hindi Version Included</h3>
+              <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Lifetime access to the Hindi edition for parents and family members.</p>
+            </div>
+
+            <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-maroon px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-gold-bright">Bonus 6</span>
+                <span class="text-xs font-semibold text-saffron-deep"><span class="line-through text-muted-foreground mr-1">₹250</span> FREE</span>
+              </div>
+              <h3 class="mt-2.5 font-serif text-xl font-bold text-maroon">Monthly Lifetime Updates</h3>
+              <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Fresh insights added monthly for modern home and workplace challenges.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MULTI-DEVICE COMPATIBILITY + HOW IT WORKS -->
+    <section class="border-y border-gold/25 bg-muted/45 py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-saffron-deep">How It Works · 3 Simple Steps</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-maroon sm:text-4xl md:text-5xl">
+            Read Anytime, on Any Device
+          </h2>
+          <div class="gold-rule mx-auto mt-4"></div>
+        </div>
+
+        <div class="mt-10 overflow-hidden rounded-3xl border border-gold/35 bg-card shadow-card">
+          <img src="images/devices-mockup.jpg" alt="Read the 25-eBook bundle on phone, tablet, and laptop" class="h-auto w-full object-cover" loading="lazy" />
+        </div>
+
+        <div class="mt-10 grid gap-5 md:grid-cols-3">
+          <div class="rounded-2xl border border-gold/30 bg-card p-6 text-center shadow-card">
+            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-temple text-gold-bright">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-maroon">1. Make Payment</h3>
+            <p class="mt-1.5 text-sm text-muted-foreground">Pay securely using UPI, Google Pay, PhonePe, Paytm, or Debit/Credit Card.</p>
+          </div>
+          <div class="rounded-2xl border border-gold/30 bg-card p-6 text-center shadow-card">
+            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-temple text-gold-bright">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z"/><polyline points="4 6 12 13 20 6"/></svg>
+            </span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-maroon">2. Get Instant Access</h3>
+            <p class="mt-1.5 text-sm text-muted-foreground">Download page opens immediately after payment and arrives on your email too.</p>
+          </div>
+          <div class="rounded-2xl border border-gold/30 bg-card p-6 text-center shadow-card">
+            <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-temple text-gold-bright">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-maroon">3. Download &amp; Read</h3>
+            <p class="mt-1.5 text-sm text-muted-foreground">No waiting, no shipping — open all 25 PDF guidebooks instantly on any device.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. WHY THESE EBOOKS ARE SO POWERFUL -->
+    <section class="bg-cream-grad py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="grid items-center gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <div class="mx-auto max-w-sm overflow-hidden rounded-3xl border-2 border-gold/45 bg-maroon-deep shadow-divine">
+              <img src="images/single-book.jpg" alt="The 25-eBook Prosperity &amp; Protection Flagship Edition" class="h-auto w-full object-cover" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <p class="text-xs font-semibold uppercase tracking-[0.22em] text-saffron-deep">The Blueprint To Positivity</p>
+            <h2 class="mt-2 font-serif text-3xl font-bold text-maroon sm:text-4xl">
+              Why These eBooks Are So Powerful
+            </h2>
+            <div class="gold-rule mt-4"></div>
+
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+                <h4 class="font-serif text-xl font-bold text-maroon">Shift Your Energy</h4>
+                <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Remove hidden blockages and welcome calm, lasting prosperity into your home using simple cosmic principles.</p>
+              </div>
+              <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+                <h4 class="font-serif text-xl font-bold text-maroon">Simple Remedies, Big Results</h4>
+                <p class="mt-1 text-xs leading-relaxed text-muted-foreground">No complicated hours-long rituals or expensive poojas — quick micro-remedies you can do at home.</p>
+              </div>
+              <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+                <h4 class="font-serif text-xl font-bold text-maroon">Astrology + Spirituality + Science</h4>
+                <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Bridges time-tested ancient wisdom with practical environmental and mindset shifts.</p>
+              </div>
+              <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card">
+                <h4 class="font-serif text-xl font-bold text-maroon">Perfect for Beginners</h4>
+                <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Zero prior knowledge needed — written in clear, actionable language for day one.</p>
+              </div>
+              <div class="rounded-2xl border border-gold/30 bg-card p-5 shadow-card sm:col-span-2">
+                <h4 class="font-serif text-xl font-bold text-maroon">Works for Every Area of Life</h4>
+                <p class="mt-1 text-xs leading-relaxed text-muted-foreground">Holistically balances money, career, business, health, deep relationships, and daily peace of mind.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. AUTHENTIC WHATSAPP-STYLE TESTIMONIALS (6 UNIQUE CHATS — ZERO DUPLICATES) -->
+    <section class="border-y border-gold/25 bg-temple py-14 text-cream sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold-bright">Loved By Thousands Across India</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-cream sm:text-4xl md:text-5xl">
+            Real Reader Messages
+          </h2>
+          <div class="gold-rule mx-auto mt-4"></div>
+          <p class="mt-3 text-sm sm:text-base text-cream/80">
+            Joined by 16,400+ readers across India rated 9.4/10 for clarity and practical ease.
+          </p>
+        </div>
+
+        <!-- 6 Unique Authentic WhatsApp Chat Frames -->
+        <div class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="wa-phone flex flex-col overflow-hidden rounded-[22px] border-[3px] border-[#1c1c1e] bg-[#EFEAE2]">
+            <!-- Android Status Bar -->
+            <div class="flex items-center justify-between bg-[#054C44] px-3.5 py-1 text-[9.5px] font-medium text-white/90">
+              <span>10:48</span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-6.3-2.3a9 9 0 0 1 12.6 0l1.4-1.4a11 11 0 0 0-15.4 0l1.4 1.4zm-3.5-3.5a14 14 0 0 1 19.6 0l1.4-1.4a16 16 0 0 0-22.4 0l1.4 1.4z"/></svg>
+                <span class="text-[9px]">78%</span>
+              </span>
+            </div>
+            <!-- WhatsApp Header -->
+            <div class="flex items-center justify-between bg-[#075E54] px-2.5 py-2 text-white">
+              <div class="flex items-center gap-2 min-w-0">
+                <svg class="h-4 w-4 shrink-0 text-white/90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-amber-600 text-[11px] font-bold text-white shadow-inner">PS</span>
+                <div class="min-w-0 leading-tight">
+                  <p class="truncate text-[12.5px] font-semibold tracking-tight">Priya S.</p>
+                  <p class="truncate text-[9.5px] text-white/75">online</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 pr-1 text-white/90">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2c1.1.4 2.3.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.2 1l-2.3 2.2z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+              </div>
+            </div>
+            <!-- Messages Area -->
+            <div class="wa-bg flex-1 space-y-2 p-2.5 text-[12px] leading-[1.35] text-[#111B21]">
+              <div class="mx-auto mb-1 w-fit rounded-lg bg-[#E1F3FB]/95 px-2.5 py-0.5 text-[9.5px] font-medium uppercase tracking-wide text-[#54656F] shadow-sm">Yesterday</div>
+              <div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Hi! I honestly didn't think Vastu stuff would work for a rented flat 😅</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">10:41 am</p>
+              </div><div class="relative mb-2 max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Tried the saltwater bowl trick near my WFH desk for 2 weeks... just got my promotion mail today after being stuck 1 full year! Feeling so relieved 🙏</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">10:42 am</p><span class="absolute -bottom-2.5 right-2 rounded-full bg-white px-1.5 py-0.5 text-[10px] shadow ring-1 ring-black/5">🙏</span>
+              </div><div class="ml-auto max-w-[84%] rounded-lg rounded-tr-none bg-[#D9FDD3] px-2.5 py-1.5 shadow-sm">
+                <p>Whoa huge congrats Priya!! Really happy for you ✨</p>
+                <p class="mt-0.5 flex items-center justify-end gap-0.5 text-[9px] text-[#667781]">10:44 am <span class="font-bold text-[#53BDEB]">✓✓</span></p>
+              </div><div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Thank you!! That ₹199 bundle literally paid for itself 100x over</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">10:46 am</p>
+              </div>
+            </div>
+            <!-- Authentic Bottom Input Bar -->
+            <div class="flex items-center gap-1.5 bg-[#EFEAE2] px-2 py-2 border-t border-black/5">
+              <div class="flex flex-1 items-center gap-2 rounded-full bg-white px-3 py-1.5 text-[11px] text-[#8696A0] shadow-sm">
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                <span class="flex-1 text-left">Message</span>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              </div>
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#00A884] text-white shadow-sm">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a1 1 0 1 0-2 0 3 3 0 0 1-6 0 1 1 0 1 0-2 0 5 5 0 0 0 4 4.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-3.1A5 5 0 0 0 17 11z"/></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="wa-phone flex flex-col overflow-hidden rounded-[22px] border-[3px] border-[#1c1c1e] bg-[#EFEAE2]">
+            <!-- Android Status Bar -->
+            <div class="flex items-center justify-between bg-[#054C44] px-3.5 py-1 text-[9.5px] font-medium text-white/90">
+              <span>9:26</span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-6.3-2.3a9 9 0 0 1 12.6 0l1.4-1.4a11 11 0 0 0-15.4 0l1.4 1.4zm-3.5-3.5a14 14 0 0 1 19.6 0l1.4-1.4a16 16 0 0 0-22.4 0l1.4 1.4z"/></svg>
+                <span class="text-[9px]">64%</span>
+              </span>
+            </div>
+            <!-- WhatsApp Header -->
+            <div class="flex items-center justify-between bg-[#075E54] px-2.5 py-2 text-white">
+              <div class="flex items-center gap-2 min-w-0">
+                <svg class="h-4 w-4 shrink-0 text-white/90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-700 text-[11px] font-bold text-white shadow-inner">SK</span>
+                <div class="min-w-0 leading-tight">
+                  <p class="truncate text-[12.5px] font-semibold tracking-tight">Sandeep K.</p>
+                  <p class="truncate text-[9.5px] text-white/75">last seen today at 9:24 am</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 pr-1 text-white/90">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2c1.1.4 2.3.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.2 1l-2.3 2.2z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+              </div>
+            </div>
+            <!-- Messages Area -->
+            <div class="wa-bg flex-1 space-y-2 p-2.5 text-[12px] leading-[1.35] text-[#111B21]">
+              <div class="mx-auto mb-1 w-fit rounded-lg bg-[#E1F3FB]/95 px-2.5 py-0.5 text-[9.5px] font-medium uppercase tracking-wide text-[#54656F] shadow-sm">Today</div>
+              <div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Bhai I tried that bay leaf manifestation thing last night for my consultancy</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">9:17 am</p>
+              </div><div class="relative mb-2 max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Subah uthte hi an old client texted wanting to restart a 6-month retainer 😂 still shocked</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">9:18 am</p><span class="absolute -bottom-2.5 right-2 rounded-full bg-white px-1.5 py-0.5 text-[10px] shadow ring-1 ring-black/5">🔥</span>
+              </div><div class="ml-auto max-w-[84%] rounded-lg rounded-tr-none bg-[#D9FDD3] px-2.5 py-1.5 shadow-sm">
+                <p>That's amazing Sandeep ji! Consistency works wonders 🙌</p>
+                <p class="mt-0.5 flex items-center justify-end gap-0.5 text-[9px] text-[#667781]">9:21 am <span class="font-bold text-[#53BDEB]">✓✓</span></p>
+              </div><div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>100% sending this link to my brother too</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">9:23 am</p>
+              </div>
+            </div>
+            <!-- Authentic Bottom Input Bar -->
+            <div class="flex items-center gap-1.5 bg-[#EFEAE2] px-2 py-2 border-t border-black/5">
+              <div class="flex flex-1 items-center gap-2 rounded-full bg-white px-3 py-1.5 text-[11px] text-[#8696A0] shadow-sm">
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                <span class="flex-1 text-left">Message</span>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              </div>
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#00A884] text-white shadow-sm">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a1 1 0 1 0-2 0 3 3 0 0 1-6 0 1 1 0 1 0-2 0 5 5 0 0 0 4 4.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-3.1A5 5 0 0 0 17 11z"/></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="wa-phone flex flex-col overflow-hidden rounded-[22px] border-[3px] border-[#1c1c1e] bg-[#EFEAE2]">
+            <!-- Android Status Bar -->
+            <div class="flex items-center justify-between bg-[#054C44] px-3.5 py-1 text-[9.5px] font-medium text-white/90">
+              <span>8:15</span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-6.3-2.3a9 9 0 0 1 12.6 0l1.4-1.4a11 11 0 0 0-15.4 0l1.4 1.4zm-3.5-3.5a14 14 0 0 1 19.6 0l1.4-1.4a16 16 0 0 0-22.4 0l1.4 1.4z"/></svg>
+                <span class="text-[9px]">52%</span>
+              </span>
+            </div>
+            <!-- WhatsApp Header -->
+            <div class="flex items-center justify-between bg-[#075E54] px-2.5 py-2 text-white">
+              <div class="flex items-center gap-2 min-w-0">
+                <svg class="h-4 w-4 shrink-0 text-white/90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-700 text-[11px] font-bold text-white shadow-inner">AD</span>
+                <div class="min-w-0 leading-tight">
+                  <p class="truncate text-[12.5px] font-semibold tracking-tight">Anjali D.</p>
+                  <p class="truncate text-[9.5px] text-white/75">online</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 pr-1 text-white/90">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2c1.1.4 2.3.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.2 1l-2.3 2.2z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+              </div>
+            </div>
+            <!-- Messages Area -->
+            <div class="wa-bg flex-1 space-y-2 p-2.5 text-[12px] leading-[1.35] text-[#111B21]">
+              <div class="mx-auto mb-1 w-fit rounded-lg bg-[#E1F3FB]/95 px-2.5 py-0.5 text-[9.5px] font-medium uppercase tracking-wide text-[#54656F] shadow-sm">2 Days Ago</div>
+              <div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>You won't believe it. Rakesh and I used to argue every single weekend about expenses</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">8:05 pm</p>
+              </div><div class="relative mb-2 max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>I started the simple clove remedy from book #22 to clear heavy energy at home. Last 2 evenings we actually sat peacefully and planned our budget together ❤️</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">8:07 pm</p><span class="absolute -bottom-2.5 right-2 rounded-full bg-white px-1.5 py-0.5 text-[10px] shadow ring-1 ring-black/5">❤️</span>
+              </div><div class="ml-auto max-w-[84%] rounded-lg rounded-tr-none bg-[#D9FDD3] px-2.5 py-1.5 shadow-sm">
+                <p>Peace at home means everything Anjali ji. So glad it helped!</p>
+                <p class="mt-0.5 flex items-center justify-end gap-0.5 text-[9px] text-[#667781]">8:11 pm <span class="font-bold text-[#53BDEB]">✓✓</span></p>
+              </div>
+            </div>
+            <!-- Authentic Bottom Input Bar -->
+            <div class="flex items-center gap-1.5 bg-[#EFEAE2] px-2 py-2 border-t border-black/5">
+              <div class="flex flex-1 items-center gap-2 rounded-full bg-white px-3 py-1.5 text-[11px] text-[#8696A0] shadow-sm">
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                <span class="flex-1 text-left">Message</span>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              </div>
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#00A884] text-white shadow-sm">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a1 1 0 1 0-2 0 3 3 0 0 1-6 0 1 1 0 1 0-2 0 5 5 0 0 0 4 4.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-3.1A5 5 0 0 0 17 11z"/></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="wa-phone flex flex-col overflow-hidden rounded-[22px] border-[3px] border-[#1c1c1e] bg-[#EFEAE2]">
+            <!-- Android Status Bar -->
+            <div class="flex items-center justify-between bg-[#054C44] px-3.5 py-1 text-[9.5px] font-medium text-white/90">
+              <span>10:02</span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-6.3-2.3a9 9 0 0 1 12.6 0l1.4-1.4a11 11 0 0 0-15.4 0l1.4 1.4zm-3.5-3.5a14 14 0 0 1 19.6 0l1.4-1.4a16 16 0 0 0-22.4 0l1.4 1.4z"/></svg>
+                <span class="text-[9px]">41%</span>
+              </span>
+            </div>
+            <!-- WhatsApp Header -->
+            <div class="flex items-center justify-between bg-[#075E54] px-2.5 py-2 text-white">
+              <div class="flex items-center gap-2 min-w-0">
+                <svg class="h-4 w-4 shrink-0 text-white/90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-indigo-700 text-[11px] font-bold text-white shadow-inner">RV</span>
+                <div class="min-w-0 leading-tight">
+                  <p class="truncate text-[12.5px] font-semibold tracking-tight">Rahul Verma</p>
+                  <p class="truncate text-[9.5px] text-white/75">last seen today at 9:59 pm</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 pr-1 text-white/90">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2c1.1.4 2.3.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.2 1l-2.3 2.2z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+              </div>
+            </div>
+            <!-- Messages Area -->
+            <div class="wa-bg flex-1 space-y-2 p-2.5 text-[12px] leading-[1.35] text-[#111B21]">
+              <div class="mx-auto mb-1 w-fit rounded-lg bg-[#E1F3FB]/95 px-2.5 py-0.5 text-[9.5px] font-medium uppercase tracking-wide text-[#54656F] shadow-sm">3 Days Ago</div>
+              <div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Quick update bhai — mixing the Moon energy routine + Rahu-Ketu tips before sleep</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">9:53 pm</p>
+              </div><div class="relative mb-2 max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Overthinking kam hui hai kaafi and sleep quality is much better. Not an overnight magic fix, just calm steady progress.</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">9:54 pm</p><span class="absolute -bottom-2.5 right-2 rounded-full bg-white px-1.5 py-0.5 text-[10px] shadow ring-1 ring-black/5">👍</span>
+              </div><div class="ml-auto max-w-[84%] rounded-lg rounded-tr-none bg-[#D9FDD3] px-2.5 py-1.5 shadow-sm">
+                <p>That's the right mindset Rahul! Small daily habits add up 💪</p>
+                <p class="mt-0.5 flex items-center justify-end gap-0.5 text-[9px] text-[#667781]">9:58 pm <span class="font-bold text-[#53BDEB]">✓✓</span></p>
+              </div>
+            </div>
+            <!-- Authentic Bottom Input Bar -->
+            <div class="flex items-center gap-1.5 bg-[#EFEAE2] px-2 py-2 border-t border-black/5">
+              <div class="flex flex-1 items-center gap-2 rounded-full bg-white px-3 py-1.5 text-[11px] text-[#8696A0] shadow-sm">
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                <span class="flex-1 text-left">Message</span>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              </div>
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#00A884] text-white shadow-sm">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a1 1 0 1 0-2 0 3 3 0 0 1-6 0 1 1 0 1 0-2 0 5 5 0 0 0 4 4.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-3.1A5 5 0 0 0 17 11z"/></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="wa-phone flex flex-col overflow-hidden rounded-[22px] border-[3px] border-[#1c1c1e] bg-[#EFEAE2]">
+            <!-- Android Status Bar -->
+            <div class="flex items-center justify-between bg-[#054C44] px-3.5 py-1 text-[9.5px] font-medium text-white/90">
+              <span>11:22</span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-6.3-2.3a9 9 0 0 1 12.6 0l1.4-1.4a11 11 0 0 0-15.4 0l1.4 1.4zm-3.5-3.5a14 14 0 0 1 19.6 0l1.4-1.4a16 16 0 0 0-22.4 0l1.4 1.4z"/></svg>
+                <span class="text-[9px]">89%</span>
+              </span>
+            </div>
+            <!-- WhatsApp Header -->
+            <div class="flex items-center justify-between bg-[#075E54] px-2.5 py-2 text-white">
+              <div class="flex items-center gap-2 min-w-0">
+                <svg class="h-4 w-4 shrink-0 text-white/90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-700 text-[11px] font-bold text-white shadow-inner">MN</span>
+                <div class="min-w-0 leading-tight">
+                  <p class="truncate text-[12.5px] font-semibold tracking-tight">Meenakshi N.</p>
+                  <p class="truncate text-[9.5px] text-white/75">online</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 pr-1 text-white/90">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2c1.1.4 2.3.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.2 1l-2.3 2.2z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+              </div>
+            </div>
+            <!-- Messages Area -->
+            <div class="wa-bg flex-1 space-y-2 p-2.5 text-[12px] leading-[1.35] text-[#111B21]">
+              <div class="mx-auto mb-1 w-fit rounded-lg bg-[#E1F3FB]/95 px-2.5 py-0.5 text-[9.5px] font-medium uppercase tracking-wide text-[#54656F] shadow-sm">Yesterday</div>
+              <div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Just finished day 9 of the 21-day positive energy challenge with my mom</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">11:14 am</p>
+              </div><div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>We cleared out the old storeroom clutter and shifted our entrance lighting — ghar genuinely feels lighter now ✨</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">11:15 am</p>
+              </div><div class="relative mb-2 max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Bonus Hindi PDF is also super clean to read on tablet</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">11:16 am</p><span class="absolute -bottom-2.5 right-2 rounded-full bg-white px-1.5 py-0.5 text-[10px] shadow ring-1 ring-black/5">✨</span>
+              </div><div class="ml-auto max-w-[84%] rounded-lg rounded-tr-none bg-[#D9FDD3] px-2.5 py-1.5 shadow-sm">
+                <p>Love that you're doing it with family! Regards to aunty 🙏</p>
+                <p class="mt-0.5 flex items-center justify-end gap-0.5 text-[9px] text-[#667781]">11:19 am <span class="font-bold text-[#53BDEB]">✓✓</span></p>
+              </div>
+            </div>
+            <!-- Authentic Bottom Input Bar -->
+            <div class="flex items-center gap-1.5 bg-[#EFEAE2] px-2 py-2 border-t border-black/5">
+              <div class="flex flex-1 items-center gap-2 rounded-full bg-white px-3 py-1.5 text-[11px] text-[#8696A0] shadow-sm">
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                <span class="flex-1 text-left">Message</span>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              </div>
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#00A884] text-white shadow-sm">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a1 1 0 1 0-2 0 3 3 0 0 1-6 0 1 1 0 1 0-2 0 5 5 0 0 0 4 4.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-3.1A5 5 0 0 0 17 11z"/></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="wa-phone flex flex-col overflow-hidden rounded-[22px] border-[3px] border-[#1c1c1e] bg-[#EFEAE2]">
+            <!-- Android Status Bar -->
+            <div class="flex items-center justify-between bg-[#054C44] px-3.5 py-1 text-[9.5px] font-medium text-white/90">
+              <span>4:35</span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-6.3-2.3a9 9 0 0 1 12.6 0l1.4-1.4a11 11 0 0 0-15.4 0l1.4 1.4zm-3.5-3.5a14 14 0 0 1 19.6 0l1.4-1.4a16 16 0 0 0-22.4 0l1.4 1.4z"/></svg>
+                <span class="text-[9px]">71%</span>
+              </span>
+            </div>
+            <!-- WhatsApp Header -->
+            <div class="flex items-center justify-between bg-[#075E54] px-2.5 py-2 text-white">
+              <div class="flex items-center gap-2 min-w-0">
+                <svg class="h-4 w-4 shrink-0 text-white/90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-purple-700 text-[11px] font-bold text-white shadow-inner">VP</span>
+                <div class="min-w-0 leading-tight">
+                  <p class="truncate text-[12.5px] font-semibold tracking-tight">Vikram Patel</p>
+                  <p class="truncate text-[9.5px] text-white/75">last seen today at 4:33 pm</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 pr-1 text-white/90">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2c1.1.4 2.3.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.2 1l-2.3 2.2z"/></svg>
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+              </div>
+            </div>
+            <!-- Messages Area -->
+            <div class="wa-bg flex-1 space-y-2 p-2.5 text-[12px] leading-[1.35] text-[#111B21]">
+              <div class="mx-auto mb-1 w-fit rounded-lg bg-[#E1F3FB]/95 px-2.5 py-0.5 text-[9.5px] font-medium uppercase tracking-wide text-[#54656F] shadow-sm">Today</div>
+              <div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>Paid via GPay and got the email link in like 10 seconds 👍</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">4:27 pm</p>
+              </div><div class="relative  max-w-[90%] rounded-lg rounded-tl-none bg-white px-2.5 py-1.5 shadow-sm">
+                <p>PDFs open cleanly on Android without zooming. The 5-minute prosperity routine + Lucky Days guide now sits on my morning checklist.</p>
+                <p class="mt-0.5 text-right text-[9px] text-[#667781]">4:28 pm</p>
+              </div><div class="ml-auto max-w-[84%] rounded-lg rounded-tr-none bg-[#D9FDD3] px-2.5 py-1.5 shadow-sm">
+                <p>Super glad the Android experience is smooth Vikram! Enjoy reading 🙌</p>
+                <p class="mt-0.5 flex items-center justify-end gap-0.5 text-[9px] text-[#667781]">4:32 pm <span class="font-bold text-[#53BDEB]">✓✓</span></p>
+              </div>
+            </div>
+            <!-- Authentic Bottom Input Bar -->
+            <div class="flex items-center gap-1.5 bg-[#EFEAE2] px-2 py-2 border-t border-black/5">
+              <div class="flex flex-1 items-center gap-2 rounded-full bg-white px-3 py-1.5 text-[11px] text-[#8696A0] shadow-sm">
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                <span class="flex-1 text-left">Message</span>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              </div>
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#00A884] text-white shadow-sm">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a1 1 0 1 0-2 0 3 3 0 0 1-6 0 1 1 0 1 0-2 0 5 5 0 0 0 4 4.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-3.1A5 5 0 0 0 17 11z"/></svg>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 Compact Verified Buyer Review Cards -->
+        <div class="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-2xl border border-gold/25 bg-maroon-deep/65 p-5">
+            <div class="mb-2 text-sm text-gold-bright">★★★★★</div>
+            <p class="text-xs leading-relaxed text-cream/85">“The 108 remedies handbook is super easy to follow. Two simple changes at my main entrance eased daily stress noticeably.”</p>
+            <p class="mt-3 text-xs font-semibold text-gold-bright">Rajesh Kumar <span class="font-normal text-cream/60">· Delhi</span></p>
+          </div>
+          <div class="rounded-2xl border border-gold/25 bg-maroon-deep/65 p-5">
+            <div class="mb-2 text-sm text-gold-bright">★★★★★</div>
+            <p class="text-xs leading-relaxed text-cream/85">“Completely new to astrology yet everything is plain English. The lucky days tracker helped time a key business contract cleanly.”</p>
+            <p class="mt-3 text-xs font-semibold text-gold-bright">Anjali Sharma <span class="font-normal text-cream/60">· Mumbai</span></p>
+          </div>
+          <div class="rounded-2xl border border-gold/25 bg-maroon-deep/65 p-5">
+            <div class="mb-2 text-sm text-gold-bright">★★★★★</div>
+            <p class="text-xs leading-relaxed text-cream/85">“The 5-minute prosperity routine fits right into my hectic IT work morning and keeps my mind clear before client calls.”</p>
+            <p class="mt-3 text-xs font-semibold text-gold-bright">Karthik Rao <span class="font-normal text-cream/60">· Bengaluru</span></p>
+          </div>
+          <div class="rounded-2xl border border-gold/25 bg-maroon-deep/65 p-5">
+            <div class="mb-2 text-sm text-gold-bright">★★★★★</div>
+            <p class="text-xs leading-relaxed text-cream/85">“Loved the 21-day energy challenge! Our home feels far lighter and less cluttered after following the simple checklist.”</p>
+            <p class="mt-3 text-xs font-semibold text-gold-bright">Neha Joshi <span class="font-normal text-cream/60">· Jaipur</span></p>
+          </div>
+          <div class="rounded-2xl border border-gold/25 bg-maroon-deep/65 p-5">
+            <div class="mb-2 text-sm text-gold-bright">★★★★★</div>
+            <p class="text-xs leading-relaxed text-cream/85">“Having the Hindi version included is a blessing. My parents are reading it independently without needing any help.”</p>
+            <p class="mt-3 text-xs font-semibold text-gold-bright">Amit Mishra <span class="font-normal text-cream/60">· Bhopal</span></p>
+          </div>
+          <div class="rounded-2xl border border-gold/25 bg-maroon-deep/65 p-5">
+            <div class="mb-2 text-sm text-gold-bright">★★★★★</div>
+            <p class="text-xs leading-relaxed text-cream/85">“The monthly lifetime updates keep everything practical for modern homes and shops. Truly great value at ₹199.”</p>
+            <p class="mt-3 text-xs font-semibold text-gold-bright">Sanjay Das <span class="font-normal text-cream/60">· Kolkata</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. ITEMIZED VALUE BREAKDOWN CARD + GUARANTEE SEAL -->
+    <section id="offer" class="bg-cream-grad py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-saffron-deep">Special Launch Offer</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-maroon sm:text-4xl md:text-5xl">
+            Complete Bundle Value Breakdown
+          </h2>
+          <div class="gold-rule mx-auto mt-4"></div>
+        </div>
+
+        <div class="mt-10 overflow-hidden rounded-3xl border-2 border-gold/50 bg-card shadow-divine">
+          <div class="bg-temple px-6 py-3.5 text-center text-cream">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-bright">Price Increasing Soon · Instant PDF Access</p>
+          </div>
+
+          <div class="p-5 sm:p-10">
+            <ul class="divide-y divide-gold/25 text-sm sm:text-base">
+              <li class="flex items-center justify-between gap-4 py-3">
+                <span class="font-medium text-ink">The 25-eBook Prosperity &amp; Protection Bundle</span>
+                <span class="shrink-0 font-semibold text-maroon">₹1,499</span>
+              </li>
+              <li class="flex items-center justify-between gap-4 py-3">
+                <span class="text-muted-foreground">Bonus 1: 108 Quick Remedies Handbook</span>
+                <span class="shrink-0 font-medium text-maroon">₹700</span>
+              </li>
+              <li class="flex items-center justify-between gap-4 py-3">
+                <span class="text-muted-foreground">Bonus 2: Lucky Days &amp; Planet Guide</span>
+                <span class="shrink-0 font-medium text-maroon">₹500</span>
+              </li>
+              <li class="flex items-center justify-between gap-4 py-3">
+                <span class="text-muted-foreground">Bonus 3: Daily Prosperity Routine</span>
+                <span class="shrink-0 font-medium text-maroon">₹400</span>
+              </li>
+              <li class="flex items-center justify-between gap-4 py-3">
+                <span class="text-muted-foreground">Bonus 4: 21-Day Positive Energy Challenge</span>
+                <span class="shrink-0 font-medium text-maroon">₹400</span>
+              </li>
+              <li class="flex items-center justify-between gap-4 py-3">
+                <span class="text-muted-foreground">Bonus 5: Hindi Version Included</span>
+                <span class="shrink-0 font-medium text-maroon">₹250</span>
+              </li>
+              <li class="flex items-center justify-between gap-4 py-3">
+                <span class="text-muted-foreground">Bonus 6: Monthly Lifetime Updates</span>
+                <span class="shrink-0 font-medium text-maroon">₹250</span>
+              </li>
+            </ul>
+
+            <div class="mt-6 rounded-2xl border border-gold/40 bg-ivory p-5 text-center sm:p-6">
+              <div class="flex items-center justify-center gap-3 text-sm text-muted-foreground">
+                <span>Total Value:</span>
+                <span class="font-semibold line-through">₹3,999</span>
+                <span class="rounded-full bg-saffron/20 px-2.5 py-0.5 text-xs font-bold text-saffron-deep">95% OFF</span>
+              </div>
+              <p class="mt-2 font-serif text-5xl font-bold leading-none text-maroon sm:text-6xl">₹199</p>
+              <p class="mt-2 text-xs sm:text-sm font-medium text-saffron-deep">
+                You Save ₹3,800 Today · One-Time Payment · Lifetime Access
+              </p>
+
+              <button type="button" data-open-checkout class="cta-btn mt-5 w-full inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-base font-bold text-cream sm:text-lg">
+                Get Instant Access — ₹199
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+
+              <p class="mt-3 text-xs text-muted-foreground">
+                UPI · Google Pay · PhonePe · Paytm · Cards · Instant Email Delivery
+              </p>
+            </div>
+
+            <!-- 100% Money-Back Guarantee Seal -->
+            <div class="mt-8 flex flex-col items-center gap-5 rounded-2xl border border-gold/35 bg-cream p-5 text-center sm:flex-row sm:text-left">
+              <img src="images/guarantee-seal.jpg" alt="100% Money Back Satisfaction Guaranteed" class="h-28 w-28 shrink-0 rounded-2xl object-contain sm:h-32 sm:w-32" loading="lazy" />
+              <div class="min-w-0">
+                <h4 class="font-serif text-2xl font-bold text-maroon">100% Satisfaction Or Your Money Back</h4>
+                <p class="mt-1.5 text-xs sm:text-sm leading-relaxed text-muted-foreground">
+                  If you face any issue — bad file quality, download error, or anything else — we will refund your full payment promptly. No questions asked. You have nothing to lose.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. INTERACTIVE FAQ ACCORDION -->
+    <section id="faq" class="border-t border-gold/25 bg-muted/45 py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-saffron-deep">Got Questions?</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold text-maroon sm:text-4xl md:text-5xl">
+            Your Questions, Answered
+          </h2>
+          <div class="gold-rule mx-auto mt-4"></div>
+        </div>
+
+        <div id="faq-list" class="mt-10 space-y-3">
+          <!-- Populated cleanly via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FINAL CLOSING CTA SECTION -->
+    <section class="bg-temple py-14 text-center text-cream sm:py-20">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold-bright">Special Offer Expires Today</p>
+        <h2 class="mt-3 font-serif text-3xl font-bold text-cream sm:text-4xl md:text-5xl">
+          Start Shifting Your Energy Today
+        </h2>
+        <p class="mx-auto mt-3 max-w-xl text-sm sm:text-base text-cream/85">
+          Get all 25 Vastu, Numerology &amp; Astrology eBooks plus all 6 Free Bonuses worth ₹2,500 — delivered instantly to your email for just <span class="font-semibold text-gold-bright">₹199</span>.
+        </p>
+
+        <div class="mt-7 flex flex-col items-center justify-center gap-3.5">
+          <button type="button" data-open-checkout class="cta-btn inline-flex items-center justify-center gap-2 rounded-full px-9 py-4 text-base font-bold text-cream sm:text-lg">
+            Get Instant Access — ₹199
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <p class="text-xs text-cream/70">One-time payment · Instant PDF Download · English &amp; Hindi</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. CLEAN FOOTER -->
+    <footer class="border-t border-gold/25 bg-muted/60 py-10 text-center">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <div class="inline-flex items-center gap-2.5">
+          <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-temple text-gold-bright">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.4L12 16.5 5.7 21l2.3-7.4-6-4.4h7.6z"/></svg>
+          </span>
+          <span class="font-serif text-xl font-bold text-maroon">Digitalkit</span>
+        </div>
+
+        <p class="mt-4 text-sm text-muted-foreground">
+          Need help with your download? Contact us at
+          <a id="support-email-link" href="mailto:support@yourstore.com" class="font-medium text-maroon underline decoration-gold/60 underline-offset-4 hover:text-saffron-deep">
+            support@yourstore.com
+          </a>
+        </p>
+
+        <p class="mt-2 text-xs text-muted-foreground">
+          Instant Digital Delivery (PDF) · Lifetime Access · English &amp; Hindi Editions Included
+        </p>
+
+        <p class="mx-auto mt-4 max-w-2xl text-[11px] leading-relaxed text-muted-foreground/80">
+          Disclaimer: This site is not a part of the Facebook™ website or Facebook™ Inc. Additionally, this site is NOT endorsed by Facebook™ in any way. FACEBOOK™ is a trademark of FACEBOOK™, Inc. Individual results vary depending on personal consistency, effort, and circumstances.
+        </p>
+
+        <p class="mt-4 text-xs text-muted-foreground">
+          © 2026 Digitalkit. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- 14. LIVE FLOATING SOCIAL-PROOF PURCHASE TOAST -->
+  <div id="social-proof-toast" role="status" aria-live="polite"
+       class="fixed inset-x-3 bottom-[76px] z-40 mx-auto max-w-[340px] rounded-2xl border border-gold/45 bg-card/95 p-3 shadow-divine backdrop-blur-md transition-all duration-500 translate-y-4 opacity-0 pointer-events-none md:inset-x-auto md:bottom-24 md:left-6 md:mx-0 md:max-w-[310px]">
+    <div class="flex items-center gap-3">
+      <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-temple text-gold-bright">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <div class="min-w-0 leading-snug">
+        <p class="truncate text-xs font-bold text-maroon">
+          <span id="toast-name">Ananya</span> from <span id="toast-city">Bengaluru</span>
+        </p>
+        <p class="text-[11px] text-muted-foreground">
+          Purchased <span class="font-medium text-ink">25-eBook Bundle</span>
+        </p>
+        <p id="toast-time" class="text-[10px] font-medium text-saffron-deep">2 minutes ago</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 15. STICKY BOTTOM BAR (ANDROID + DESKTOP) -->
+  <div class="fixed inset-x-0 bottom-0 z-50 border-t border-gold/35 bg-card/95 px-3 py-2.5 shadow-divine backdrop-blur-md sm:px-5">
+    <div class="mx-auto flex max-w-4xl items-center justify-between md:justify-center gap-3 md:gap-8">
+      <div class="leading-tight md:flex md:items-center md:gap-3">
+        <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">Today only</p>
+        <p class="font-serif text-2xl font-bold text-maroon sm:text-2xl md:text-3xl leading-none">
+          ₹199 <span class="font-sans text-sm font-normal text-muted-foreground line-through md:text-base">₹3,999</span>
+        </p>
+      </div>
+
+      <div class="hidden md:flex items-center gap-1.5">
+        <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+          <span class="js-cd-hrs">03</span>
+        </div>
+        <span class="font-bold text-maroon">:</span>
+        <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+          <span class="js-cd-min">59</span>
+        </div>
+        <span class="font-bold text-maroon">:</span>
+        <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+          <span class="js-cd-sec">55</span>
+        </div>
+      </div>
+
+      <button type="button" data-open-checkout class="cta-btn inline-flex items-center justify-center gap-1.5 rounded-full px-6 py-2.5 text-sm font-bold text-cream sm:px-7 sm:py-2.5 md:px-7 md:py-2.5 md:text-sm">
+        Buy Now
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // LIVE CHECKOUT CONFIG: Replace CHECKOUT_URL with your SuperProfile/Razorpay URL
+    // =========================================================================
+    const CHECKOUT_URL = 'https://superprofile.bio/vp/25-powerful-remedy-books--simple-steps-for-wealth--career---peace';
+
+    document.querySelectorAll('[data-open-checkout]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (typeof fbq === 'function') fbq('track', 'InitiateCheckout');
+        if (CHECKOUT_URL) {
+          window.location.href = CHECKOUT_URL;
+        } else {
+          var offerEl = document.getElementById('offer');
+          if (offerEl) offerEl.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // =========================================================================
+    // POPULATE ALL 25 EBOOKS
+    // =========================================================================
+    const EBOOKS = [
+      'Wealth & Prosperity Remedies',
+      'Career Growth Remedies',
+      'Business Success Remedies',
+      'Rahu-Ketu Remedies',
+      'Health & Wellness Remedies',
+      'Moon Energy Techniques',
+      'Vastu Remedies',
+      'Love & Relationship Remedies',
+      'Manifestation Remedies',
+      'Financial Freedom Remedies',
+      'Protection Remedies',
+      'Chakra Healing Remedies',
+      'Spiritual Growth Remedies',
+      'Luck & Fortune Remedies',
+      'Stress Relief Remedies',
+      'Sleep & Relaxation Remedies',
+      'Kundalini Activation Remedies',
+      'Third Eye Awakening Remedies',
+      'Family Harmony Remedies',
+      'Life Purpose & Success Remedies',
+      'Magical Cinnamon Remedies',
+      'Powerful Cloves Remedies',
+      'Simple Vastu Remedies',
+      'Miraculous Sesame Remedies',
+      'Missing Number Remedies'
+    ];
+
+    const ebooksGrid = document.getElementById('ebooks-grid');
+    if (ebooksGrid) {
+      ebooksGrid.innerHTML = EBOOKS.map(function (title, i) {
+        var num = String(i + 1).padStart(2, '0');
+        return (
+          '<div class="flex items-center gap-3 border-b border-gold/20 py-3">' +
+            '<span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-muted font-mono text-xs font-bold text-maroon">' + num + '</span>' +
+            '<span class="text-sm font-medium text-ink">' + title + '</span>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    // =========================================================================
+    // POPULATE 12 FAQs + ACCORDION
+    // =========================================================================
+    const FAQS = [
+      { q: 'How will I receive the eBooks after purchase?', a: "You'll get instant access immediately after payment. A download page opens automatically, and you'll also receive the eBooks on your email for future access." },
+      { q: 'Are these remedies difficult to perform?', a: 'Not at all. Most remedies use simple household items like salt, cloves, cinnamon, bay leaves, sesame seeds, and other easily available materials. No complicated rituals are required.' },
+      { q: "I'm completely new to astrology. Can I still use these eBooks?", a: "Absolutely. These eBooks are written in simple, beginner-friendly language. Even if you've never studied astrology before, you'll be able to understand and apply the remedies easily." },
+      { q: 'What topics are covered inside the 25-Book Bundle?', a: 'The bundle covers remedies and guidance related to wealth, career growth, business success, relationships, positive energy, Vastu, numerology, planetary remedies, Rahu-Ketu remedies, manifestation, home prosperity, protection from negativity, and more.' },
+      { q: 'Will these remedies guarantee results?', a: 'Results vary from person to person and depend on consistency, effort, and individual circumstances. These remedies are intended as spiritual and personal-development practices designed to foster a positive and focused mindset.' },
+      { q: 'Do I need to buy expensive gemstones, poojas, or special materials?', a: 'No. Most remedies can be practiced using affordable and commonly available household items. The focus is on simplicity and practical application.' },
+      { q: 'Can I read these eBooks on my mobile phone?', a: 'Yes. All eBooks are provided in PDF format and can be read on any smartphone, tablet, laptop, or desktop computer.' },
+      { q: 'Is my payment secure?', a: 'Yes. All payments are processed through trusted and secure payment gateways. Your personal information and payment details remain protected.' },
+      { q: 'Are the eBooks available in Hindi?', a: 'Yes. Hindi versions are available. After purchase, simply reach out to our support team and we will help you access the Hindi edition.' },
+      { q: 'What if I face any issue with downloading the eBooks?', a: 'Our support team is ready to help. If you experience any issue with payment, download, or access, email our support address and we will assist you promptly.' },
+      { q: 'Why is this 25-Book Bundle available at such a low price?', a: 'Our goal is to make these teachings accessible to as many people as possible. This special launch offer lets you access the complete collection at a fraction of its regular value.' },
+      { q: 'Will I get lifetime access?', a: 'Yes. Once downloaded, the eBooks are yours to keep forever. There are no monthly fees, subscriptions, or recurring charges.' }
+    ];
+
+    const faqList = document.getElementById('faq-list');
+    if (faqList) {
+      faqList.innerHTML = FAQS.map(function (item, idx) {
+        return (
+          '<div class="faq-item rounded-2xl border border-gold/30 bg-card shadow-card transition" data-open="' + (idx === 0 ? 'true' : 'false') + '">' +
+            '<button type="button" class="flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6">' +
+              '<span class="font-serif text-lg font-bold text-maroon sm:text-xl leading-snug">' + (idx + 1) + '. ' + item.q + '</span>' +
+              '<svg class="faq-icon h-5 w-5 shrink-0 text-saffron-deep transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>' +
+            '</button>' +
+            '<div class="faq-content px-5 sm:px-6">' +
+              '<p class="pb-4 text-sm leading-relaxed text-muted-foreground">' + item.a + '</p>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join('');
+
+      faqList.querySelectorAll('.faq-item button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var parent = btn.closest('.faq-item');
+          var isOpen = parent.getAttribute('data-open') === 'true';
+          faqList.querySelectorAll('.faq-item').forEach(function (el) {
+            el.setAttribute('data-open', 'false');
+          });
+          if (!isOpen) parent.setAttribute('data-open', 'true');
+        });
+      });
+    }
+
+    // =========================================================================
+    // COUNTDOWN TIMER (SYNCED TOP + BOTTOM BARS)
+    // =========================================================================
+    (function () {
+      var KEY = 'cg_25ebook_timer_v2';
+      var FOUR_HOURS = (3 * 3600 + 59 * 60 + 55) * 1000;
+      var end;
+      try { end = parseInt(localStorage.getItem(KEY), 10); } catch (e) {}
+      if (!end || isNaN(end) || end < Date.now() + 60000) {
+        end = Date.now() + FOUR_HOURS;
+        try { localStorage.setItem(KEY, String(end)); } catch (e) {}
+      }
+
+      function tick() {
+        var diff = Math.max(0, end - Date.now());
+        if (diff === 0) {
+          end = Date.now() + FOUR_HOURS;
+          try { localStorage.setItem(KEY, String(end)); } catch (e) {}
+          diff = FOUR_HOURS;
+        }
+        var totalSec = Math.floor(diff / 1000);
+        var h = String(Math.floor(totalSec / 3600)).padStart(2, '0');
+        var m = String(Math.floor((totalSec % 3600) / 60)).padStart(2, '0');
+        var s = String(totalSec % 60).padStart(2, '0');
+        document.querySelectorAll('.js-cd-hrs').forEach(function (el) { el.textContent = h; });
+        document.querySelectorAll('.js-cd-min').forEach(function (el) { el.textContent = m; });
+        document.querySelectorAll('.js-cd-sec').forEach(function (el) { el.textContent = s; });
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+
+    // =========================================================================
+    // LIVE FLOATING SOCIAL-PROOF TOAST (16 INDIAN BUYERS & CITIES)
+    // =========================================================================
+    (function () {
+      var buyers = [
+        { name: 'Aarav', city: 'Mumbai', time: '2 minutes ago' },
+        { name: 'Meera', city: 'Delhi', time: '4 minutes ago' },
+        { name: 'Rohan', city: 'Bengaluru', time: '5 minutes ago' },
+        { name: 'Kavya', city: 'Hyderabad', time: '7 minutes ago' },
+        { name: 'Karthik', city: 'Chennai', time: '9 minutes ago' },
+        { name: 'Sneha', city: 'Pune', time: '11 minutes ago' },
+        { name: 'Arjun', city: 'Kolkata', time: '14 minutes ago' },
+        { name: 'Priya', city: 'Ahmedabad', time: '16 minutes ago' },
+        { name: 'Siddharth', city: 'Lucknow', time: '18 minutes ago' },
+        { name: 'Nandini', city: 'Indore', time: '21 minutes ago' },
+        { name: 'Vivek', city: 'Kochi', time: '24 minutes ago' },
+        { name: 'Pooja', city: 'Bhopal', time: '27 minutes ago' },
+        { name: 'Nikhil', city: 'Nagpur', time: '31 minutes ago' },
+        { name: 'Ritu', city: 'Surat', time: '35 minutes ago' },
+        { name: 'Harsh', city: 'Chandigarh', time: '39 minutes ago' },
+        { name: 'Simran', city: 'Amritsar', time: '42 minutes ago' }
+      ];
+
+      var toast = document.getElementById('social-proof-toast');
+      var elName = document.getElementById('toast-name');
+      var elCity = document.getElementById('toast-city');
+      var elTime = document.getElementById('toast-time');
+      if (!toast) return;
+
+      var idx = 0;
+      function showNext() {
+        var b = buyers[idx % buyers.length];
+        elName.textContent = b.name;
+        elCity.textContent = b.city;
+        elTime.textContent = b.time;
+        toast.classList.add('toast-visible');
+        setTimeout(function () {
+          toast.classList.remove('toast-visible');
+        }, 4200);
+        idx++;
+      }
+      setTimeout(showNext, 3500);
+      setInterval(showNext, 9500);
+    })();
+
+    // =========================================================================
+    // SUBTLE HERO GOLDEN PARTICLES
+    // =========================================================================
+    (function () {
+      var container = document.getElementById('hero-particles');
+      if (!container) return;
+      for (var i = 0; i < 16; i++) {
+        var dot = document.createElement('span');
+        var size = 3 + Math.random() * 5;
+        dot.style.width = size + 'px';
+        dot.style.height = size + 'px';
+        dot.style.left = (Math.random() * 100) + '%';
+        dot.style.top = (25 + Math.random() * 75) + '%';
+        dot.style.animationDuration = (6 + Math.random() * 7) + 's';
+        dot.style.animationDelay = (Math.random() * 6) + 's';
+        container.appendChild(dot);
+      }
+    })();
+  </script>
+</body>
+</html>
